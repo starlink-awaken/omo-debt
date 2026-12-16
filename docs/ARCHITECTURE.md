@@ -1,6 +1,6 @@
 # omo-debt Architecture
 
-> Architecture overview for **omo-debt**. For the full workspace architecture, see [`../../ARCHITECTURE.md`](../../ARCHITECTURE.md).
+> Architecture overview for **omo-debt**. For the full workspace architecture, see [`../../ARCHITECTURE.md`](https://github.com/starlink-awaken/omostation/blob/main/ARCHITECTURE.md).
 
 ## Responsibilities
 
