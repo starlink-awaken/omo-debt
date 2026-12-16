@@ -8,8 +8,8 @@ This directory collects project-level documentation for **omo-debt**.
 ## Document Map
 
 - [`../README.md`](../README.md) — Project overview and quick start
-- [`ARCHITECTURE.md`](../ARCHITECTURE.md)) — Architecture overview
-- [`API.md`](../API.md)) — API / command-line / usage reference
+- [`ARCHITECTURE.md`](../ARCHITECTURE.md) — Architecture overview
+- [`API.md`](../API.md) — API / command-line / usage reference
 - [`../BOUNDARY.md`](../BOUNDARY.md) — Boundaries and interfaces
 - [`../CALLCHAIN.md`](../CALLCHAIN.md) — Call chains and interaction flows
 - [`../CAPABILITY-MAP.md`](../CAPABILITY-MAP.md) — Capability map
